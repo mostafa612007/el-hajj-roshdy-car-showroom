@@ -24,7 +24,7 @@ export const vehicles: Vehicle[] = [
     condition: "new",
     mileage: 0,
     engine: 1500,
-    image: "/images/cars/mercedes.webp",
+    image: "images/cars/mercedes.webp",
     description:
       "أناقة مرسيدس في كل تفصيلة. تصميم رياضي مميز، مقصورة مريحة وتجهيزات متكاملة تمنحك تجربة قيادة مختلفة.",
   },
@@ -38,7 +38,7 @@ export const vehicles: Vehicle[] = [
     condition: "used",
     mileage: 28000,
     engine: 1600,
-    image: "/images/cars/tucson.webp",
+    image: "images/cars/tucson.webp",
     description:
       "سيارة عائلية بمساحة رحبة وتصميم جريء. تجمع بين راحة الرحلات الطويلة وسهولة القيادة في المدينة.",
   },
@@ -52,7 +52,7 @@ export const vehicles: Vehicle[] = [
     condition: "new",
     mileage: 0,
     engine: 2000,
-    image: "/images/cars/bmw.webp",
+    image: "images/cars/bmw.webp",
     description:
       "أداء رياضي وشخصية لا تخطئها العين. سيدان فاخرة بتجهيزات M Sport ولمسات داخلية تعزز متعة كل رحلة.",
   },
@@ -66,7 +66,7 @@ export const vehicles: Vehicle[] = [
     condition: "used",
     mileage: 45000,
     engine: 1600,
-    image: "/images/cars/toyota.webp",
+    image: "images/cars/toyota.webp",
     description:
       "الاختيار العملي لكل يوم. راحة واعتمادية ومساحة مناسبة للعائلة، مع تجهيزات تساعدك على الاستمتاع بالطريق.",
   },
@@ -80,7 +80,7 @@ export const vehicles: Vehicle[] = [
     condition: "new",
     mileage: 0,
     engine: 1600,
-    image: "/images/cars/sportage.webp",
+    image: "images/cars/sportage.webp",
     description:
       "تصميم عصري يجمع بين القوة والراحة. مقصورة واسعة وتجهيزات عملية تناسب مغامراتك اليومية ورحلات العائلة.",
   },
@@ -94,7 +94,7 @@ export const vehicles: Vehicle[] = [
     condition: "new",
     mileage: 0,
     engine: 1500,
-    image: "/images/cars/mg.webp",
+    image: "images/cars/mg.webp",
     description:
       "كروس أوفر بتصميم أنيق وقيمة مميزة. مساحة داخلية مريحة وتجهيزات متكاملة لكل أفراد العائلة.",
   },

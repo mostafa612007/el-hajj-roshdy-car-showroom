@@ -141,7 +141,7 @@ function Hero({ onContact }: { onContact: () => void }) {
     <section className="hero" id="home" aria-labelledby="hero-title">
       <img
         className="hero-photo"
-        src="/images/showroom-hero.webp"
+        src="images/showroom-hero.webp"
         width="2400"
         height="1600"
         alt="سيارة مرسيدس سوداء داخل صالة عرض السيارات"
